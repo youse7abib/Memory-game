@@ -1,24 +1,22 @@
-🎮 Memory Game
-A simple memory card matching game built with HTML, CSS, and JavaScript.
-📖 Description
-Match pairs of technology logos by flipping cards. The game tracks your wrong attempts and shows a congratulations message when you win.
-✨ Features
+# Memory Game
 
-Player name input
-Random card shuffle
-Wrong tries counter
-Sound effects for matches
-Win detection
-Responsive design
+A card-matching game with a technology theme: flip two cards, keep them if they match.
 
-🛠️ Technologies
+## How it works
 
-HTML5
-CSS3
-JavaScript
+A fixed set of framework and language logos (HTML, CSS, JS, React, Vue, Angular, Vite, Nest, Python, JSET) is duplicated and shuffled into the grid. Each pair is checked on the second flip; matching pairs stay open, misses flip back after a short delay. Success and fail sounds play with the result.
 
-🎯 How to Play
+## Stack
 
-Click "Start Game" and enter your name
-Flip cards to find matching pairs
-Match all pairs to win!
+HTML, CSS and vanilla JavaScript. No dependencies.
+
+## Run it
+
+Open `index.html`.
+
+## Files
+
+- `index.html` - grid and controls
+- `main.js` - shuffle, flip logic, match checking, sound
+- `style.css` - card and grid styling
+- `Assest/` - logo images and audio
